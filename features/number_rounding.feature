@@ -1,14 +1,4 @@
 Feature: számok kerekítése
-
-  # TODO:    
-    - Szám kerekítése felfelé (pl. 3.7 → 4) decimals=0 
-   - Szám kerekítése lefelé (pl. 3.2 → 3) decimals=0
-   - Szám kerekítése egy tizedesjegyre (pl. 3.45 → 3.5) decimals=1
-   - Szám kerekítése két tizedesjegyre (pl. 3.456 → 3.46) decimals=2
-   - Határon lévő szám (pl. 3.5 → 4) decimals=0
-   - Negatív szám lefelé (pl. -3.7 → -4) decimals=0
-   - Negatív szám lefelé (pl. -3.2 → -3) decimals=0
-
   Scenario Outline: kerekít
     Given the number is "<number>" 
     And the decimal is "<decimals>"
